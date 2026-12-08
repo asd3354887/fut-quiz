@@ -1,5 +1,5 @@
 /* quiz PWA: network-first; never cache HTML shell */
-const CACHE = 'quiz-shell-futquiz_v1-1796700437';
+const CACHE = 'quiz-shell-futquiz_v1-1796700897';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => clients.claim()));
